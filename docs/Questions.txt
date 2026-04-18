@@ -1,0 +1,31 @@
+Operational Reality
+
+How many invoices are created per day on average — and does that spike seasonally?
+Right now, how is all this being managed? Excel, paper, another software — and what's breaking down that made you want this built?
+
+Users & Access
+
+Among the 20-30 users, how many distinct roles exist beyond owner and staff? For example — does a manager see everything a staff member can't?
+Can any user edit or delete records, or is that only the owner?
+
+Invoice & Document Logic
+
+Do invoices ever have partial payments — like a buyer pays 60% now, 40% later? Or is it always full payment?
+Are the PDF layouts (invoice, packing list) something you have a fixed format for already, or do you need that designed from scratch?
+
+Inventory
+
+When stock hits zero, should the system block new invoices for that item — or just warn?
+Do you buy inventory from specific suppliers that also need to be tracked, or is it just items in and out?
+
+Finance Side
+
+Beyond worker salaries and purchases, what other expense categories matter to you — and do you need this to connect to any accounting software like Tally or QuickBooks?
+
+Data & Documents
+
+You mentioned uploading receipts and files — roughly what volume per month, and what formats? Just PDFs and images?
+
+Timeline & Constraints
+
+Do you have a hard deadline, or are you more focused on getting it right? And is there an existing system whose data needs to be migrated in?

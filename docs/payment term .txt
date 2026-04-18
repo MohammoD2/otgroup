@@ -1,0 +1,28 @@
+🟢 Upfront (40%) → High clarity, LOW usable output
+
+What stays in upfront:
+System blueprint (locked)
+UI direction (key screens)
+Auth + role system (basic working)
+Database + architecture setup
+
+
+🟡 Mid (30%) → First Real MVP (THIS is where MVP lives)
+
+This is where your thinking needs correction.
+
+👉 MVP should be HERE, not upfront.
+
+What they get:
+Working dashboard (basic but real data)
+Buyers / Workers / Inventory (complete CRUD)
+Invoice creation system (usable)
+Core logic working (inventory deduction, calculations)
+
+🔵 Final (30%) → Full power + polish
+Payments system
+Reports
+Document generation (PDF, packing list)
+Tracking logic (unpaid, balances)
+Search + filters
+Final UI polish
